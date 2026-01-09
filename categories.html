@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/home.css">
+    <link rel="stylesheet" href="CSS/logged_in_home.css">
+    <link rel="stylesheet" href="CSS/categories.css">
+
+</head>
+
+<body>
+
+    <header class="home-header">
+
+        <!-- LEFT : Logo -->
+        <div class="home-logo-section">
+            <img src="images/logo.png" alt="Logo" class="home-logo">
+            <span class="home-brand">VibeyGiftoy</span>
+        </div>
+
+        <!-- MIDDLE : Nav + Search -->
+        <div class="home-middle-section">
+
+            <nav class="home-nav">
+                <a href="logged_in_home.html" class="home-nav-link active">Home</a>
+                <a href="categories.html" class="home-nav-link">Categories</a>
+                <a href="gallery.html" class="home-nav-link">Gallery</a>
+                <a href="blogs.html" class="home-nav-link">Blogs</a>
+                <a href="contact.html" class="home-nav-link">Contact us</a>
+                <a href="about.html" class="home-nav-link">About us</a>
+            </nav>
+
+            <!-- SEARCH BAR BELOW NAV -->
+            <div class="home-search-box">
+                <input type="text" id="home-search" class="home-search-input" placeholder="Search"
+                    onfocus="homeAutoFillSearch()">
+                <img src="images/lens.png" alt="Search" class="home-search-icon">
+            </div>
+
+        </div>
+
+        <!-- NAVBAR ICONS -->
+        <div class="logged-icons">
+
+            <!-- PROFILE -->
+            <div class="logged-icons-profile">
+                <img src="images/profile-pic.png" alt="Profile" onclick="toggleProfilePopup()" style="width: 80px;">
+
+                <div class="profile-popup" id="profilePopup">
+                    <h3>My Accounts</h3>
+                    <a href="personal_info.html">Personal Information</a>
+                    <a href="my_order.html">My Order</a>
+                    <a href="track.html">Tracking Order</a>
+                    <a href="password_manager.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+
+            <!-- WISHLIST -->
+            <a href="wish_list.html" class="logged-icons-wishlist">
+                <img src="images/wish-list-icon.png" alt="Wishlist">
+            </a>
+
+            <!-- CART -->
+            <a href="cart_product_card.html" class="logged-icons-cart">
+                <img src="images/cart-icon.png" alt="Cart">
+            </a>
+
+            <!-- BELL -->
+            <div class="logged-icons-bell">
+                <img src="images/bell-icon.png" alt="Notifications" onclick="toggleNotification()">
+            </div>
+        </div>
+
+        <!-- NOTIFICATION POPUP -->
+        <div class="notification-popup" id="notificationPopup">
+            <span class="close-btn" onclick="toggleNotification()">×</span>
+            <h3><img src="images/noti-img.png" class="noti-img">Order/Delivery Notification</h3>
+            <p>We offer fast and reliable delivery to ensure your gifts arrive fresh,on time and beautifully
+                packaged.Choose from standard, express or same-day delivery options at checkout.</p>
+        </div>
+
+
+
+    </header>
+
+
+
+    <div class="catego">
+        <div class="catego-image-row">
+            <img src="images/noti-img.png" alt="Birthday Flowers" class="catego-imgs">
+            <img src="images/catego-2.png" alt="Couple with Gift" class="catego-imgs">
+            <img src="images/catego-3.png" alt="Birthday Card" class="catego-imgs">
+        </div>
+        <div class="catego-page-title">Categories</div>
+
+
+        <div class="catego-filter-container">
+            <div class="catego-filter-header">Filter section</div>
+            <div class="bar-btn">
+                <div class="catego-filter-bar">
+                    <div class="catego-filter-section" data-category="Occasion">
+                        <div class="catego-filter-title">Occasion <span class="catego-filter-arrow">▼</span></div>
+                        <div class="catego-filter-dropdown">
+                            <label><input type="radio" name="occasion" value="Birthday"> Birthday</label>
+                            <label><input type="radio" name="occasion" value="Anniversary"> Anniversary</label>
+                            <label><input type="radio" name="occasion" value="Wedding"> Wedding</label>
+                            <label><input type="radio" name="occasion" value="Engagement"> Engagement</label>
+                            <button>Submit</button>
+                        </div>
+                    </div>
+
+                    <div class="catego-filter-section" data-category="Gift type">
+                        <div class="catego-filter-title">Gift type <span class="catego-filter-arrow">▼</span></div>
+                        <div class="catego-filter-dropdown">
+                            <label><input type="radio" name="gift" value="Personalized"> Personalized</label>
+                            <label><input type="radio" name="gift" value="Home Decor"> Home Decor</label>
+                            <label><input type="radio" name="gift" value="Tech Gadgets"> Tech Gadgets</label>
+                            <label><input type="radio" name="gift" value="Toys & Games"> Toys & Games</label>
+                            <button>Submit</button>
+                        </div>
+                    </div>
+
+                    <div class="catego-filter-section" data-category="Price type">
+                        <div class="catego-filter-title">Price type <span class="catego-filter-arrow">▼</span></div>
+                        <div class="catego-filter-dropdown">
+                            <label><input type="radio" name="price" value="Under $10"> Under $10</label>
+                            <label><input type="radio" name="price" value="$10 – $25"> $10 – $25</label>
+                            <label><input type="radio" name="price" value="$25 – $50"> $25 – $50</label>
+                            <label><input type="radio" name="price" value="Over $200"> Over $200</label>
+                            <button>Submit</button>
+                        </div>
+                    </div>
+
+                    <div class="catego-filter-section" data-category="Delivery">
+                        <div class="catego-filter-title">Delivery <span class="catego-filter-arrow">▼</span></div>
+                        <div class="catego-filter-dropdown">
+                            <label><input type="radio" name="delivery" value="Same-Day"> Same-Day</label>
+                            <label><input type="radio" name="delivery" value="Next-Day"> Next-Day</label>
+                            <label><input type="radio" name="delivery" value="Scheduled"> Scheduled</label>
+                            <label><input type="radio" name="delivery" value="Express"> Express</label>
+                            <button>Submit</button>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="catego-filter-explore">Explore now</button>
+            </div>
+
+        </div>
+
+
+        <div class="catego-grid">
+
+            <!-- CARD-1 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-1.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Picture Cup set</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD -2--->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-2.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Gadget Accessories</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+            <!-- CARD-3 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-3.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Picture Frame Set</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-4 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-4.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Subscription Set</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-5 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-5.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Greeting Frame Set</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-6 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-6.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Flower Combo Set</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-7 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-7.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Toys Combo Set</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-8 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-8.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Stationary Sets</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-9 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-9.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Picture Frame Set</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-10 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-10.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Picture Frame Set</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-11 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-11.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Picture Clock Set</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-12 --->
+            <div class="catego-card">
+                <div class="catego-img-box">
+                    <img src="images/cat-12.png" class="catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="catego-title">The Family Frame Set</h3>
+                <p class="catego-price">Rs: 1000 Per Package</p>
+
+                <div class="catego-btn-row">
+                    <button class="catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CUSTOMIZATION POPUP -->
+        <div class="catego-popup" id="categoPopup">
+            <div class="catego-popup-content">
+
+                <h2 class="catego-page-title" style="margin-top: -50px;">Gift Customization Details Form</h2>
+
+                <div class="catego-form-grid">
+
+                    <div>
+                        <label>Recipient’s Name</label><br>
+                        <input id="recName" onfocus="fillName(this)">
+                    </div>
+
+                    <div>
+                        <label>Color choice</label><br>
+                        <input id="colorChoice" onfocus="fillColor(this)">
+                    </div>
+
+                    <div>
+                        <label>Date/month/year</label><br>
+                        <input id="dateInput" onfocus="fillDate(this)">
+                    </div>
+
+                    <div>
+                        <label>Fonts style</label><br>
+                        <input id="fontStyle" onfocus="fillFont(this)">
+                    </div>
+
+                    <div>
+                        <label>Custom Message</label><br>
+                        <textarea id="customMsg" onfocus="fillMessage(this)"></textarea>
+                    </div>
+
+                    <div class="catego-upload-box" onclick="autoFillUploadImage()">
+                        <div class="dot-crcl" id="uploadText">
+                            <span class="catego-upload-arrow" id="uploadArrow">↑</span>
+                        </div>
+
+
+                        <div class="catego-img-preview">
+                            <img id="previewImg" alt="">
+                        </div>
+                    </div>
+
+
+
+
+
+                </div>
+
+                <div class="catego-radio">
+                    <img src="images/pop-cat.png" alt="Extra image">
+                    <label><input type="radio" name="gift"> Yes</label>
+                    <label><input type="radio" name="gift"> No</label>
+                </div>
+
+                <button class="catego-submit" onclick="showSuccess()">Submit</button>
+
+            </div>
+        </div>
+
+        <!-- SUCCESS MESSAGE -->
+        <div class="catego-success" id="categoSuccess">
+            <div class="catego-success-text">
+                <h1>Customization Details Updated Successfully</h1>
+                <h2>Check Your Dashboard</h2>
+            </div>
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <footer class="home-ftr-footer">
+
+        <div class="home-ftr-container">
+
+            <!-- LOGO COLUMN -->
+            <div class="home-ftr-logo-column">
+                <img src="images/logo.png" alt="Logo" class="home-ftr-logo">
+                <span class="home-brand">VibeyGiftoy</span>
+            </div>
+
+            <!-- CUSTOMER SERVICE -->
+            <div class="home-ftr-column">
+                <h4 class="home-ftr-title">Customer service</h4>
+                <a href="#">My Account</a>
+                <a href="#">Checkup</a>
+                <a href="#">FAQ</a>
+                <a href="#">Return</a>
+            </div>
+
+            <!-- COMPANY -->
+            <div class="home-ftr-column">
+                <h4 class="home-ftr-title">Company</h4>
+                <a href="#">About us</a>
+                <a href="#">Blogs</a>
+                <a href="#">Contact us</a>
+                <a href="#">Career</a>
+            </div>
+
+            <!-- INFORMATION -->
+            <div class="home-ftr-column">
+                <h4 class="home-ftr-title">Our information</h4>
+                <a href="#">Privacy</a>
+                <a href="#">Terms & Condition</a>
+                <a href="#">Customer Feed back</a>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="home-ftr-column">
+                <p>Mobile: 123-456-789</p>
+                <p>Email_Vibeygif@gmail.com</p>
+                <p>Address : 12,north city-001</p>
+
+                <div class="home-ftr-socials">
+                    <img src="images/wts-up-ftr.png" alt="WhatsApp">
+                    <img src="images/fb-ftr.png" alt="Facebook">
+                    <img src="images/ig-ftr.png" alt="Instagram">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="home-ftr-bottom">
+            <p>© 2025 Giftey.co. All rights reserved.</p>
+            <p>
+                <a href="#">Terms & Conditions</a> |
+                <a href="#">Privacy Policy</a>
+            </p>
+        </div>
+
+    </footer>
+
+    <script>
+        function homeAutoFillSearch() {
+            const homeSearchInput = document.getElementById("home-search");
+            if (homeSearchInput.value === "") {
+                homeSearchInput.value = "Personolization gifts";
+            }
+        }
+    </script>
+
+    <script>
+        function toggleNotification() {
+            const popup = document.getElementById("notificationPopup");
+
+            if (popup.style.display === "flex") {
+                popup.style.display = "none";
+            } else {
+                popup.style.display = "flex";
+            }
+        }
+    </script>
+
+    <script>
+        function toggleProfilePopup() {
+            const popup = document.getElementById("profilePopup");
+
+            if (popup.style.display === "block") {
+                popup.style.display = "none";
+            } else {
+                popup.style.display = "block";
+            }
+        }
+    </script>
+
+
+
+    <script>
+        function toggleHeart(el) {
+            if (el.innerHTML === "♡") {
+                el.innerHTML = "♥";
+                el.style.background = "white";
+                el.style.color = "var(--yellow-color)";
+            } else {
+                el.innerHTML = "♡";
+                el.style.background = "white";
+            }
+        }
+
+        function goToCart() {
+            window.location.href = "cart_product_card.html";
+        }
+
+    </script>
+    <script>
+        function openCustomize(btn) {
+            // open popup
+            document.getElementById("categoPopup").style.display = "block";
+
+            // make sure input starts EMPTY
+            document.getElementById("recName").value = "";
+        }
+
+    </script>
+
+    <script>
+        let selectedCardImg = "";
+
+        function openCustomize(btn) {
+            document.getElementById("categoPopup").style.display = "block";
+
+            // clear preview first
+            document.getElementById("previewImg").src = "";
+
+            // store product image (do not show yet)
+            selectedCardImg =
+                btn.closest(".catego-card")
+                    .querySelector(".catego-img").src;
+        }
+
+    </script>
+    <script>
+        function autoFillUploadImage() {
+            if (selectedCardImg !== "") {
+                const previewImg = document.getElementById("previewImg");
+                const arrow = document.getElementById("uploadArrow");
+                const text = document.getElementById("uploadText");
+
+                previewImg.src = selectedCardImg;
+
+
+                // hide arrow and text
+                arrow.style.display = "none";
+                text.style.display = "none";
+            }
+        }
+    </script>
+
+    <script>
+
+
+
+        function showSuccess() {
+            document.getElementById("categoPopup").style.display = "none";
+            document.getElementById("categoSuccess").style.display = "block";
+        }
+
+        /* AUTO-FILL ON CLICK (FOCUS) */
+        function fillName(input) {
+            if (input.value === "") {
+                input.value = "David Johnson";
+            }
+        }
+
+        function fillColor(input) {
+            if (input.value === "") {
+                input.value = "Golden Theme";
+            }
+        }
+
+        function fillDate(input) {
+            if (input.value === "") {
+                input.value = "19/09/2025";
+            }
+        }
+
+        function fillFont(input) {
+            if (input.value === "") {
+                input.value = "Italic style";
+            }
+        }
+
+        function fillMessage(textarea) {
+            if (textarea.value.trim() === "") {
+                textarea.value =
+                    "Wishing you a day filled with love, laughter, and gifts";
+            }
+        }
+    </script>
+
+
+    <script>
+        // Toggle dropdown
+        const sections = document.querySelectorAll('.catego-filter-section');
+        sections.forEach(section => {
+            const title = section.querySelector('.catego-filter-title');
+            const dropdown = section.querySelector('.catego-filter-dropdown');
+            const arrow = section.querySelector('.catego-filter-arrow');
+
+            title.addEventListener('click', () => {
+                // Close other dropdowns
+                sections.forEach(s => {
+                    if (s !== section) s.querySelector('.catego-filter-dropdown').style.display = 'none';
+                });
+
+                dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
+                arrow.textContent = dropdown.style.display === 'block' ? '▲' : '▼';
+            });
+
+            // Submit button inside dropdown
+            dropdown.querySelector('button').addEventListener('click', () => {
+                const selected = dropdown.querySelector('input[type="radio"]:checked');
+                if (selected) {
+                    title.childNodes[0].textContent = selected.value + ' ';
+                    dropdown.style.display = 'none';
+                    arrow.textContent = '▼';
+                } else {
+                    alert('Please select an option');
+                }
+            });
+        });
+
+        // Explore button
+        document.querySelector('.catego-filter-explore').addEventListener('click', () => {
+            window.location.href = 'sub_categories.html';
+        });
+
+        // Close dropdown if clicked outside
+        document.addEventListener('click', function (event) {
+            sections.forEach(section => {
+                if (!section.contains(event.target)) {
+                    const dropdown = section.querySelector('.catego-filter-dropdown');
+                    const arrow = section.querySelector('.catego-filter-arrow');
+                    dropdown.style.display = 'none';
+                    arrow.textContent = '▼';
+                }
+            });
+        });
+    </script>
+
+
+
+</body>
+
+</html>

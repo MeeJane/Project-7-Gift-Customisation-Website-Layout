@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Customisation Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/home.css">
+    <link rel="stylesheet" href="CSS/logged_in_home.css">
+
+</head>
+
+<body>
+
+    <header class="home-header">
+
+        <!-- LEFT : Logo -->
+        <div class="home-logo-section">
+            <img src="images/logo.png" alt="Logo" class="home-logo">
+            <span class="home-brand">VibeyGiftoy</span>
+        </div>
+
+        <!-- MIDDLE : Nav + Search -->
+        <div class="home-middle-section">
+
+            <nav class="home-nav">
+                <a href="logged_in_home.html" class="home-nav-link active">Home</a>
+                <a href="categories.html" class="home-nav-link">Categories</a>
+                <a href="gallery.html" class="home-nav-link">Gallery</a>
+                <a href="blogs.html" class="home-nav-link">Blogs</a>
+                <a href="contact.html" class="home-nav-link">Contact us</a>
+                <a href="about.html" class="home-nav-link">About us</a>
+            </nav>
+
+            <!-- SEARCH BAR BELOW NAV -->
+            <div class="home-search-box">
+                <input type="text" id="home-search" class="home-search-input" placeholder="Search"
+                    onfocus="homeAutoFillSearch()">
+                <img src="images/lens.png" alt="Search" class="home-search-icon">
+            </div>
+
+        </div>
+
+        <!-- NAVBAR ICONS -->
+        <div class="logged-icons">
+
+            <!-- PROFILE -->
+            <div class="logged-icons-profile">
+                <img src="images/profile-pic.png" alt="Profile" onclick="toggleProfilePopup()" style="width: 80px;">
+
+                <div class="profile-popup" id="profilePopup">
+                    <h3>My Accounts</h3>
+                    <a href="personal_info.html">Personal Information</a>
+                    <a href="my_order.html">My Order</a>
+                    <a href="track.html">Tracking Order</a>
+                    <a href="password_manager.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+
+            <!-- WISHLIST -->
+            <a href="wish_list.html" class="logged-icons-wishlist">
+                <img src="images/wish-list-icon.png" alt="Wishlist">
+            </a>
+
+            <!-- CART -->
+            <a href="cart_product_card.html" class="logged-icons-cart">
+                <img src="images/cart-icon.png" alt="Cart">
+            </a>
+
+            <!-- BELL -->
+            <div class="logged-icons-bell">
+                <img src="images/bell-icon.png" alt="Notifications" onclick="toggleNotification()">
+            </div>
+        </div>
+
+        <!-- NOTIFICATION POPUP -->
+        <div class="notification-popup" id="notificationPopup">
+            <span class="close-btn" onclick="toggleNotification()">×</span>
+            <h3><img src="images/noti-img.png" class="noti-img">Order/Delivery Notification</h3>
+            <p>We offer fast and reliable delivery to ensure your gifts arrive fresh,on time and beautifully
+                packaged.Choose from standard, express or same-day delivery options at checkout.</p>
+        </div>
+
+
+
+    </header>
+
+
+
+
+    <div class="home">
+
+        <section class="home-hero">
+            <div class="home-hero-container">
+
+                <!-- LEFT : BACKGROUND IMAGE -->
+                <div class="home-hero-img"></div>
+
+                <!-- RIGHT CONTENT -->
+                <div class="home-hero-content">
+
+                    <h1 class="home-hero-title">Wrapped with Love</h1>
+
+                    <p class="home-hero-text">
+                        Every gift tells a story – add your personal touch with thoughtful
+                        wrapping and heartfelt notes
+                    </p>
+                    <div class="hero-flex">
+                        <div class="home-hero-btn-row">
+                            <button class="home-hero-btn" onclick="goToCategories()">Explore now</button>
+                            <div class="home-hero-enquiry-wrap">
+                                <a href="#" class="home-hero-link">Enquiry</a>
+                                <div class="home-hero-enquiry-bar">
+                                    <span class="home-hero-dot"></span>
+                                    <span class="home-hero-dot"></span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- AVATARS + RATING -->
+                        <div class="home-hero-rating">
+
+                            <div class="home-hero-avatars">
+                                <img src="images/ava-1.jpg" class="home-hero-avatar1">
+                                <img src="images/ava-2.jpg" class="home-hero-avatar2">
+                                <img src="images/ava-3.jpg" class="home-hero-avatar3">
+                                <img src="images/ava-4.jpg" class="home-hero-avatar4">
+                                <div class="home-hero-avatar-plus">
+                                    <img src="images/ava-5.jpg" class="home-hero-avatar5">
+                                    <span class="home-hero-plus">+</span>
+                                </div>
+
+
+                            </div>
+
+                            <div class="home-hero-rating-text">
+                                <strong>4.9k Ratings+</strong><br>
+                                <span class="cust">Trusted by 50K customers</span>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- why choose us -->
+
+        <section class="home-choose">
+            <h2 class="home-choose-title">Why Choose Us</h2>
+
+            <div class="home-choose-grid">
+
+                <!-- ITEM 1 -->
+                <div class="home-choose-item">
+                    <div class="home-choose-img-wrap">
+                        <img src="images/choose-1.png" alt="Curated Gifts" class="home-choose-img">
+                    </div>
+                    <p class="home-choose-text">Curated Gift Collections</p>
+                </div>
+
+                <!-- ITEM 2 -->
+                <div class="home-choose-item">
+                    <div class="home-choose-img-wrap">
+                        <img src="images/choose-2.png" alt="Personalization" class="home-choose-img">
+                    </div>
+                    <p class="home-choose-text">Personalization options</p>
+                </div>
+
+                <!-- ITEM 3 -->
+                <div class="home-choose-item">
+                    <div class="home-choose-img-wrap">
+                        <img src="images/choose-3.png" alt="Delivery" class="home-choose-img">
+                    </div>
+                    <p class="home-choose-text">Fast &amp; Reliable Delivery</p>
+                </div>
+
+                <!-- ITEM 4 -->
+                <div class="home-choose-item">
+                    <div class="home-choose-img-wrap">
+                        <img src="images/choose-4.png" alt="Payments" class="home-choose-img">
+                    </div>
+                    <p class="home-choose-text">Easy &amp; Secure Payments</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <h1 class="home-choose-title">Featured Collections</h1>
+        <!-- Featured collections -->
+        <div class="home-catego-grid">
+
+
+            <!-- CARD-1 --->
+            <div class="home-catego-card">
+                <div class="home-catego-img-box">
+                    <img src="images/wish-img1.png" class="home-catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="home-catego-title">The Picture Frame set</h3>
+                <p class="home-catego-price">Rs: 1000 Per Package</p>
+
+                <div class="home-catego-btn-row">
+                    <button class="home-catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="home-catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-2 --->
+            <div class="home-catego-card">
+                <div class="home-catego-img-box">
+                    <img src="images/img-2.png" class="home-catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="home-catego-title">The Picture Frame set</h3>
+                <p class="home-catego-price">Rs: 1000 Per Package</p>
+
+                <div class="home-catego-btn-row">
+                    <button class="home-catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="home-catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD-3 --->
+            <div class="home-catego-card">
+                <div class="home-catego-img-box">
+                    <img src="images/wish-img1.png" class="home-catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="home-catego-title">The Picture Frame set</h3>
+                <p class="home-catego-price">Rs: 1000 Per Package</p>
+
+                <div class="home-catego-btn-row">
+                    <button class="home-catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="home-catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+            <!-- CARD-4 --->
+            <div class="home-catego-card">
+                <div class="home-catego-img-box">
+                    <img src="images/wish-img1.png" class="home-catego-img">
+                    <div class="catego-heart" onclick="toggleHeart(this)">♡</div>
+                </div>
+
+                <h3 class="home-catego-title">The Picture Frame set</h3>
+                <p class="home-catego-price">Rs: 1000 Per Package</p>
+
+                <div class="home-catego-btn-row">
+                    <button class="home-catego-shop" onclick="goToCart()">Shop now</button>
+                    <button class="home-catego-customize" onclick="openCustomize(this)">
+                        Customize
+                    </button>
+                </div>
+            </div>
+
+
+        </div>
+
+        <!-- special offer -->
+
+        <section class="home-offer-section">
+
+            <!-- TOP HEADING -->
+            <div class="home-choose-title">
+                Special offer & discounts
+            </div>
+
+            <!-- CONTENT -->
+            <div class="home-offer-content">
+
+                <!-- LEFT SIDE -->
+                <div class="home-offer-left">
+
+                    <!-- ANIMATED TITLES -->
+                    <div class="home-offer-wrapper">
+
+                        <!-- Title 1 -->
+                        <div class="home-offer-title home-offer-title-one">
+                            SEASON <span class="home-offer-yellow">COLLECTIONS</span>
+                            GET <span class="home-offer-orange">30%</span>
+                        </div>
+
+                        <!-- Title 2 -->
+                        <div class="home-offer-title home-offer-title-two">
+                            OFF SEASON <span class="home-offer-yellow">COLLECTIONS</span>
+                            GET <span class="home-offer-orange">30%</span>
+                        </div>
+
+                    </div>
+
+                    <!-- TAGLINE -->
+                    <div class="home-offer-tagline">
+                        "Unwrap the Joy – Special Offers Just for You!"
+                    </div>
+
+                    <!-- DESCRIPTION -->
+                    <div class="home-offer-description">
+                        Celebrate every moment with thoughtful gifts at irresistible prices.<br>
+                        Discover handpicked treasures for every occasion – now on<br>
+                        limited-time discount!
+                    </div>
+
+                </div>
+
+                <!-- RIGHT SIDE IMAGE -->
+                <div class="home-offer-right">
+                    <img src="images/offer.png" alt="Special Offer" class="home-offer-image">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Faqs -->
+
+        <section class="home-faq-section">
+
+            <div class="home-faq-title">
+                Frequently Asked Questions
+            </div>
+
+            <div class="home-faq-container">
+
+                <!-- FAQ 1 -->
+                <div class="home-faq-item active">
+                    <div class="home-faq-question">
+                        <span>1. What types of gifts do you offer?</span>
+                        <span class="home-faq-icon">∧</span>
+                    </div>
+                    <div class="home-faq-answer">
+                        <p>
+                            We offer a wide range of gifts for all occasions—birthdays,
+                            anniversaries, weddings, corporate events, and more.
+                            Our collection includes personalized items, luxury hampers,
+                            home decor, custom keepsakes, and curated gift boxes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="home-faq-item">
+                    <div class="home-faq-question">
+                        <span>2. Do you offer gift wrapping or personalized messages?</span>
+                        <span class="home-faq-icon">∧</span>
+                    </div>
+                    <div class="home-faq-answer">
+                        <p>
+                            Yes! We offer free gift wrapping and the option to include
+                            a personalized message with every order.
+                            Simply select the option during checkout.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="home-faq-item">
+                    <div class="home-faq-question">
+                        <span>3. How long does delivery take?</span>
+                        <span class="home-faq-icon">∧</span>
+                    </div>
+                    <div class="home-faq-answer">
+                        <p>
+                            Delivery times vary depending on your location and the product.
+                            Standard shipping usually takes 3–7 business days,
+                            while express shipping is available for 1–3 day delivery.
+                            Custom items may take an extra 1–2 days.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+    <footer class="home-ftr-footer">
+
+        <div class="home-ftr-container">
+
+            <!-- LOGO COLUMN -->
+            <div class="home-ftr-logo-column">
+                <img src="images/logo.png" alt="Logo" class="home-ftr-logo">
+                <span class="home-brand">VibeyGiftoy</span>
+            </div>
+
+            <!-- CUSTOMER SERVICE -->
+            <div class="home-ftr-column">
+                <h4 class="home-ftr-title">Customer service</h4>
+                <a href="#">My Account</a>
+                <a href="#">Checkup</a>
+                <a href="#">FAQ</a>
+                <a href="#">Return</a>
+            </div>
+
+            <!-- COMPANY -->
+            <div class="home-ftr-column">
+                <h4 class="home-ftr-title">Company</h4>
+                <a href="#">About us</a>
+                <a href="#">Blogs</a>
+                <a href="#">Contact us</a>
+                <a href="#">Career</a>
+            </div>
+
+            <!-- INFORMATION -->
+            <div class="home-ftr-column">
+                <h4 class="home-ftr-title">Our information</h4>
+                <a href="#">Privacy</a>
+                <a href="#">Terms & Condition</a>
+                <a href="#">Customer Feed back</a>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="home-ftr-column">
+                <p>Mobile: 123-456-789</p>
+                <p>Email_Vibeygif@gmail.com</p>
+                <p>Address : 12,north city-001</p>
+
+                <div class="home-ftr-socials">
+                    <img src="images/wts-up-ftr.png" alt="WhatsApp">
+                    <img src="images/fb-ftr.png" alt="Facebook">
+                    <img src="images/ig-ftr.png" alt="Instagram">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="home-ftr-bottom">
+            <p>© 2025 Giftey.co. All rights reserved.</p>
+            <p>
+                <a href="#">Terms & Conditions</a> |
+                <a href="#">Privacy Policy</a>
+            </p>
+        </div>
+
+    </footer>
+
+    <script>
+        function homeAutoFillSearch() {
+            const homeSearchInput = document.getElementById("home-search");
+            if (homeSearchInput.value === "") {
+                homeSearchInput.value = "Personolization gifts";
+            }
+        }
+    </script>
+
+    <script>
+        function toggleNotification() {
+            const popup = document.getElementById("notificationPopup");
+
+            if (popup.style.display === "flex") {
+                popup.style.display = "none";
+            } else {
+                popup.style.display = "flex";
+            }
+        }
+    </script>
+
+    <script>
+        function toggleProfilePopup() {
+            const popup = document.getElementById("profilePopup");
+
+            if (popup.style.display === "block") {
+                popup.style.display = "none";
+            } else {
+                popup.style.display = "block";
+            }
+        }
+    </script>
+
+
+
+    <script>
+        function goToCategories() {
+            window.location.href = "categories.html";
+        }
+    </script>
+
+    <script>
+        function toggleHeart(el) {
+            if (el.innerHTML === "♡") {
+                el.innerHTML = "♥";
+                el.style.background = "white";
+                el.style.color = "var(--yellow-color)";
+            } else {
+                el.innerHTML = "♡";
+                el.style.background = "white";
+            }
+        }
+
+        function goToCart() {
+            window.location.href = "cart_product_card.html";
+        }
+
+    </script>
+
+
+    <script>
+        /* FAQ TOGGLE */
+        document.querySelectorAll('.home-faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+
+                document.querySelectorAll('.home-faq-item').forEach(faq => {
+                    if (faq !== item) faq.classList.remove('active');
+                });
+
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+</body>
+
+</html>

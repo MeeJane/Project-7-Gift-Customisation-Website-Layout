@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Customisation Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/home.css">
+    <link rel="stylesheet" href="CSS/logged_in_home.css">
+    <link rel="stylesheet" href="CSS/blogs.css">
+
+</head>
+
+<body>
+
+    <header class="home-header">
+
+        <!-- LEFT : Logo -->
+        <div class="home-logo-section">
+            <img src="images/logo.png" alt="Logo" class="home-logo">
+            <span class="home-brand">VibeyGiftoy</span>
+        </div>
+
+        <!-- MIDDLE : Nav + Search -->
+        <div class="home-middle-section">
+
+            <nav class="home-nav">
+                <a href="logged_in_home.html" class="home-nav-link ">Home</a>
+                <a href="categories.html" class="home-nav-link">Categories</a>
+                <a href="gallery.html" class="home-nav-link">Gallery</a>
+                <a href="blogs.html" class="home-nav-link active">Blogs</a>
+                <a href="contact.html" class="home-nav-link">Contact us</a>
+                <a href="about.html" class="home-nav-link">About us</a>
+            </nav>
+
+            <!-- SEARCH BAR BELOW NAV -->
+            <div class="home-search-box">
+                <input type="text" id="home-search" class="home-search-input" placeholder="Search"
+                    onfocus="homeAutoFillSearch()">
+                <img src="images/lens.png" alt="Search" class="home-search-icon">
+            </div>
+
+        </div>
+
+        <!-- NAVBAR ICONS -->
+        <div class="logged-icons">
+
+            <!-- PROFILE -->
+            <div class="logged-icons-profile">
+                <img src="images/profile-pic.png" alt="Profile" onclick="toggleProfilePopup()" style="width: 80px;">
+
+                <div class="profile-popup" id="profilePopup">
+                    <h3>My Accounts</h3>
+                    <a href="personal_info.html">Personal Information</a>
+                    <a href="my_order.html">My Order</a>
+                    <a href="track.html">Tracking Order</a>
+                    <a href="password_manager.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+
+            <!-- WISHLIST -->
+            <a href="wish_list.html" class="logged-icons-wishlist">
+                <img src="images/wish-list-icon.png" alt="Wishlist">
+            </a>
+
+            <!-- CART -->
+            <a href="cart_product_card.html" class="logged-icons-cart">
+                <img src="images/cart-icon.png" alt="Cart">
+            </a>
+
+            <!-- BELL -->
+            <div class="logged-icons-bell">
+                <img src="images/bell-icon.png" alt="Notifications" onclick="toggleNotification()">
+            </div>
+        </div>
+
+        <!-- NOTIFICATION POPUP -->
+        <div class="notification-popup" id="notificationPopup">
+            <span class="close-btn" onclick="toggleNotification()">×</span>
+            <h3><img src="images/noti-img.png" class="noti-img">Order/Delivery Notification</h3>
+            <p>We offer fast and reliable delivery to ensure your gifts arrive fresh,on time and beautifully
+                packaged.Choose from standard, express or same-day delivery options at checkout.</p>
+        </div>
+
+
+
+    </header>
+
+
+
+    <div class="blogs-page">
+        <div class="blog-page-title">Gifting Inspiration Blog</div>
+        <div class="blog-page-desc">Discover thoughtful gift ideas,seasonal trends and expert tips to make every
+            occassion special</div>
+
+        <section class="blogs">
+            <!-- TOP IMAGES -->
+            <div class="blogs-top-images">
+                <img src="images/blog-1.png" alt="Gift Box">
+                <img src="images/blog-2.png" alt="Couple Gift">
+                <img src="images/blog-3.png" alt="Family Gift">
+                <img src="images/blog-4.png" alt="Family Gift">
+
+            </div>
+            <div class="blogs-container">
+
+                <!-- LEFT CONTENT -->
+                <div class="blogs-main">
+
+
+
+                    <!-- MAIN POST -->
+                    <div class="main-post" style="margin-left: 40px;">
+                        <h2 class="blogs-title" >
+                            Ultimate Holiday Gift Guide 2025: 50+ Ideas for Everyone
+                        </h2>
+
+                        <p class="blogs-desc" >
+                            The holiday season is here, and finding the perfect gift can feel overwhelming.
+                            Whether you're shopping for family, friends, or colleagues, our comprehensive
+                            guide has something special for everyone on your list.
+                        </p>
+
+                        <p class="blogs-meta">Holiday Gifts Gift Guide</p>
+                        <a href="#" class="blogs-readmore">Read More →</a>
+                    </div>
+
+                    <!-- BLOG GRID -->
+                    <div class="blogs-post-grid">
+
+                        <div class="blogs-post" style="font-size: 24px;width: 420px;">
+                            <img src="images/blog-5.png" alt="Personalized Gift">
+                            <p class="blogs-author blogs-highlight" style="font-size: 24px;" >Michael Chen · Dec 10, 2025</p>
+                            <h3 class="blogs-post-title" style="font-size: 24px;">
+                                10 Personalized Gift Ideas That Show You Care
+                            </h3>
+                            <p class="blogs-post-desc" style="font-size: 24px;">
+                                Make your gifts truly meaningful with these creative personalization ideas...
+                            </p>
+                            <a href="#" class="blogs-readmore">Read More →</a>
+                        </div>
+                        <div class="img-clm">
+                            <div class="blogs-post">
+                                <img src="images/blog-6.png" alt="Engraved Gift">
+                            </div>
+                            <div class="item-row">
+                                <div class="blogs-post" style="width: 300px;height: 400px;">
+                                    <img src="images/blog-7.png" alt="Money Gift">
+                                </div>
+
+                            </div>
+                        </div>
+
+
+
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDEBAR -->
+                <aside class="blogs-sidebar">
+
+                    <div class="blogs-box blogs-categories">
+                        <h3 class="blogs-box-title">Popular Categories</h3>
+                        <ul>
+                            <li>Holiday Gifts <span>23</span></li>
+                            <li>Birthday Ideas <span>18</span></li>
+                            <li>Wedding Gifts <span>15</span></li>
+                            <li>Corporate Gifts <span>12</span></li>
+                            <li>DIY Gifts <span>9</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="blogs-box" style="background-color: white; width:400px">
+                        <h3 class="blogs-box-title" style="font-size: 32px;color: var(--yellow-color);">Recent Posts</h3>
+                        <p>Last-Minute Gift Wrapping Hacks<br><span>Dec 5, 2025</span></p>
+                        <p>Gifts for the Tech Enthusiast<br><span>Dec 3, 2025</span></p>
+                    </div>
+
+                    <div class="blogs-post" style="width: 440px;margin-top: 50px;margin-left: -20px;">
+                        <p class="blogs-author blogs-highlight"style="font-size: 32px;">Emma Davis · Dec 8, 2025</p>
+                        <h3 class="blogs-post-title">
+                            Thoughtful Gifts Under $25
+                        </h3>
+                        <p class="blogs-post-desc" style="font-size: 20px;">
+                            Great gifts don't have to break the bank. Discover amazing options...
+                        </p>
+                        <a href="#" class="blogs-readmore">Read More →</a>
+                    </div>
+
+                </aside>
+
+            </div>
+        </section>
+
+
+    </div>
+
+
+
+
+
+
+    <footer class="home-ftr-footer">
+
+        <div class="home-ftr-container">
+
+            <!-- LOGO COLUMN -->
+            <div class="home-ftr-logo-column">
+                <img src="images/logo.png" alt="Logo" class="home-ftr-logo">
+                <span class="home-brand">VibeyGiftoy</span>
+            </div>
+
+            <!-- CUSTOMER SERVICE -->
+            <div class="home-ftr-column">
+                <h4 class="home-ftr-title">Customer service</h4>
+                <a href="#">My Account</a>
+                <a href="#">Checkup</a>
+                <a href="#">FAQ</a>
+                <a href="#">Return</a>
+            </div>
+
+            <!-- COMPANY -->
+            <div class="home-ftr-column">
+                <h4 class="home-ftr-title">Company</h4>
+                <a href="#">About us</a>
+                <a href="#">Blogs</a>
+                <a href="#">Contact us</a>
+                <a href="#">Career</a>
+            </div>
+
+            <!-- INFORMATION -->
+            <div class="home-ftr-column">
+                <h4 class="home-ftr-title">Our information</h4>
+                <a href="#">Privacy</a>
+                <a href="#">Terms & Condition</a>
+                <a href="#">Customer Feed back</a>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="home-ftr-column">
+                <p>Mobile: 123-456-789</p>
+                <p>Email_Vibeygif@gmail.com</p>
+                <p>Address : 12,north city-001</p>
+
+                <div class="home-ftr-socials">
+                    <img src="images/wts-up-ftr.png" alt="WhatsApp">
+                    <img src="images/fb-ftr.png" alt="Facebook">
+                    <img src="images/ig-ftr.png" alt="Instagram">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="home-ftr-bottom">
+            <p>© 2025 Giftey.co. All rights reserved.</p>
+            <p>
+                <a href="#">Terms & Conditions</a> |
+                <a href="#">Privacy Policy</a>
+            </p>
+        </div>
+
+    </footer>
+
+    <script>
+        function homeAutoFillSearch() {
+            const homeSearchInput = document.getElementById("home-search");
+            if (homeSearchInput.value === "") {
+                homeSearchInput.value = "Personolization gifts";
+            }
+        }
+    </script>
+
+    <script>
+        function toggleNotification() {
+            const popup = document.getElementById("notificationPopup");
+
+            if (popup.style.display === "flex") {
+                popup.style.display = "none";
+            } else {
+                popup.style.display = "flex";
+            }
+        }
+    </script>
+
+    <script>
+        function toggleProfilePopup() {
+            const popup = document.getElementById("profilePopup");
+
+            if (popup.style.display === "block") {
+                popup.style.display = "none";
+            } else {
+                popup.style.display = "block";
+            }
+        }
+    </script>
+
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,181 @@
+
+body{
+    width: 120vw;
+}
+.logged-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* ICON IMAGES */
+.logged-icons img {
+    width: 40px;
+    cursor: pointer;
+}
+
+/* PROFILE POPUP */
+.profile-popup {
+    display: none;
+    
+    position: absolute;
+    top: 160px;
+    left: 40px;
+    background: var(--yellow-color);
+    color: white;
+    width: 360px;
+    font-size: 1.4rem;
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 999;
+}
+
+.profile-popup h3 {
+    margin-bottom: 15px;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+}
+
+.profile-popup a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 12px 0;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    background-color: black;
+}
+
+/* PROFILE POSITION */
+.logged-icons-profile {
+    position: relative;
+}
+
+/* NOTIFICATION POPUP */
+.notification-popup {
+    margin-top: 170px;
+    width: 80vw;
+    display: none;
+    flex-direction: column;   
+    gap: 12px;
+    position: absolute;
+    top: 120px;
+    left: 200px;
+    width: 80vw;
+    background: var(--yellow-color);
+    padding: 25px;
+    border-radius: 15px;
+    z-index: 998;
+    font-size: 1.3rem;
+}
+
+
+.notification-popup h3 {
+    margin-bottom: 15px;
+}
+
+
+.noti-img{
+    width: 25px;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+@media (max-width: 767px) {
+
+  body {
+    width: 100vw;
+    overflow-x: hidden;
+  }
+
+  /* ICONS */
+  .logged-icons {
+    gap: 15px;
+  }
+
+  .logged-icons img {
+    width: 30px;
+  }
+
+  /* PROFILE POPUP */
+  .profile-popup {
+    top: 90px;
+    left: 10px;
+    width: 90vw;
+    font-size: 1.2rem;
+    padding: 15px;
+  }
+
+  .profile-popup a {
+    font-size: 1.2rem;
+    padding: 10px;
+  }
+
+  /* NOTIFICATION POPUP */
+  .notification-popup {
+    top: 80px;
+    left: 5%;
+    width: 90vw;
+    font-size: 1.1rem;
+    padding: 15px;
+    margin-top: 0;
+  }
+
+  .noti-img {
+    width: 20px;
+  }
+
+  /* CLOSE BUTTON */
+  .close-btn {
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+  }
+}
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  body {
+    width: 100vw;
+    overflow-x: hidden;
+  }
+
+  /* ICONS */
+  .logged-icons {
+    gap: 20px;
+  }
+
+  .logged-icons img {
+    width: 35px;
+  }
+
+  /* PROFILE POPUP */
+  .profile-popup {
+    top: 130px;
+    left: 20px;
+    width: 320px;
+    font-size: 1.3rem;
+  }
+
+  /* NOTIFICATION POPUP */
+  .notification-popup {
+    top: 120px;
+    left: 5%;
+    width: 90vw;
+    font-size: 1.2rem;
+    padding: 20px;
+  }
+
+  .noti-img {
+    width: 22px;
+  }
+}
